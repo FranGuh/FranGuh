@@ -17,6 +17,13 @@ I build web apps (React, Node.js, PostgreSQL, AWS) and desktop apps (Tauri, Rust
 
 ### 🛠️ Featured projects
 
+<p align="center">
+  <a href="https://github.com/plynte-labs/LiveAudio"><img src="assets/liveaudio.png" alt="LiveAudio: live local subtitles for streamers" width="49%"></a>
+  <a href="https://github.com/plynte-labs/OpenCohost"><img src="assets/opencohost.png" alt="OpenCohost: local AI co-host for streamers" width="49%"></a>
+  <a href="https://github.com/plynte-labs/brick-draw"><img src="assets/brick-draw.png" alt="Brick.draw: lightweight drawing app" width="49%"></a>
+  <a href="https://plynte.com"><img src="assets/plynte-labs.png" alt="Plynte Labs: open-source local-first AI tools" width="49%"></a>
+</p>
+
 | Project | Stack | What it does |
 | --- | --- | --- |
 | **[LiveAudio](https://github.com/plynte-labs/LiveAudio)** | `Rust` `Tauri 2` `ONNX Runtime` `Parakeet` `Whisper` `WebSocket` | Real-time local subtitles for streamers. 100% native Rust, no Python needed, OBS overlay, Windows/Linux. |
