@@ -22,7 +22,6 @@ I build web apps (React, Node.js, PostgreSQL, AWS) and desktop apps (Tauri, Rust
 | **[LiveAudio](https://github.com/plynte-labs/LiveAudio)** | `Rust` `Tauri 2` `ONNX Runtime` `Parakeet` `Whisper` `WebSocket` | Real-time local subtitles for streamers. 100% native Rust, no Python needed, OBS overlay, Windows/Linux. |
 | **[OpenCohost](https://github.com/plynte-labs/OpenCohost)** | `Python` `Ollama` `Tauri 2` `React` | Local AI co-host for streamers (Kira): listens to you, reads your live chat, answers out loud and remembers conversations. Viewer chat stays on your machine by default. Desktop app: [OpenCohost_UI](https://github.com/FranGuh/OpenCohost_UI). |
 | **[Brick.draw](https://github.com/plynte-labs/brick-draw)** | `Tauri 2` `Rust` `React` `TypeScript` | Lightweight drawing app built to use as little RAM as possible, with optional AI image generation through a local server. |
-| **[literate-API](https://github.com/FranGuh/literate-API)** | `Node.js` `Express` `PostgreSQL` `JWT` `Zod` | Security-hardened REST API for a developer portfolio: ownership checks in SQL, database audit log, idempotent writes and WebP images. Each decision is documented in an ADR and covered by a test. |
 | **[EngramView](https://github.com/FranGuh/EngramView)** | `Tauri` `React` `TypeScript` | Read-only desktop viewer for local Engram memory stores. |
 | **Floppy** *(private)* | `Python` `CUDA` `DBSCAN` `SQLite` | GPU computer-vision pipeline for unsupervised face clustering at scale, with explicit VRAM management. |
 
