@@ -1,4 +1,4 @@
-# Hi, I'm Francisco Salgado (FranGuh) 👋
+# Hi, I'm Francisco Salgado (FranGuh)
 
 **Full-Stack Developer · Local AI Engineer**
 Morelos, México · Open to remote Full-Stack and AI Engineer roles, or relocation · Spanish (native) / English (advanced)
@@ -7,7 +7,7 @@ I build web apps (React, Node.js, PostgreSQL, AWS) and desktop apps (Tauri, Rust
 
 ---
 
-### ⚡ Highlights
+### Highlights
 
 - **Python → Rust rewrite (LiveAudio):** moved the whole pipeline (audio capture, voice activity detection, speech recognition, WebSocket broadcast, process supervision) from Python to native Rust. Idle memory went from **~959 MB to ~65 MB** and cold start from **~2.8 s to ~17 ms**. [See benchmarks →](https://github.com/plynte-labs/LiveAudio#results-native-rust-ort-vs-legacy-python)
 - **Local speech recognition on any GPU:** NVIDIA Parakeet and Whisper running on ONNX Runtime with DirectML (NVIDIA, AMD and Intel GPUs) or CPU, streamed as live subtitles into OBS.
@@ -15,7 +15,7 @@ I build web apps (React, Node.js, PostgreSQL, AWS) and desktop apps (Tauri, Rust
 
 ---
 
-### 🛠️ Featured projects
+### Featured projects
 
 <p align="center">
   <a href="https://github.com/plynte-labs/LiveAudio"><img src="assets/liveaudio.png" alt="LiveAudio: live local subtitles for streamers" width="49%"></a>
@@ -34,7 +34,7 @@ I build web apps (React, Node.js, PostgreSQL, AWS) and desktop apps (Tauri, Rust
 
 ---
 
-### 💻 Tech I've shipped with
+### Tech I've shipped with
 
 ```
 Web        : React, TypeScript, Next.js, Svelte, Tailwind
