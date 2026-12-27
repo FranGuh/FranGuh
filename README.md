@@ -1,3 +1,5 @@
+<img width="1600" height="400" alt="github" src="https://github.com/user-attachments/assets/df30e221-ff14-4851-9d9a-32480452526a" />
+
 # Hi, I'm Francisco Salgado (FranGuh)
 
 **Full-Stack Developer · Local AI Engineer**
